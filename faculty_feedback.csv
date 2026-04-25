@@ -1,0 +1,501 @@
+faculty_name,subject,comment,is_abusive,overall_rating
+Prof. Johnson,Data Structures,Great teaching style,0,1
+Prof. Brown,Machine Learning,Strict grading,0,1
+Prof. Brown,Calculus,Strict grading,0,4
+Prof. Johnson,Machine Learning,Strict grading,0,2
+Dr. Smith,Data Structures,Strict grading,0,2
+Prof. Johnson,Thermodynamics,Too fast in class,0,1
+Prof. Brown,Thermodynamics,Very helpful,0,4
+Prof. Johnson,Calculus,Needs more examples,0,5
+Prof. Brown,Thermodynamics,Needs more examples,0,5
+Dr. Smith,Thermodynamics,You are an idiot,1,1
+Dr. Smith,Data Structures,Always available,0,1
+Dr. Williams,Data Structures,Always available,0,5
+Dr. Davis,Thermodynamics,Needs more examples,0,5
+Dr. Williams,Calculus,Too fast in class,0,4
+Dr. Smith,Calculus,Very helpful,0,2
+Prof. Johnson,Machine Learning,Needs more examples,0,4
+Prof. Brown,Calculus,Very clear explanations,0,4
+Dr. Davis,Thermodynamics,Always available,0,2
+Dr. Williams,Machine Learning,Very clear explanations,0,1
+Dr. Smith,Calculus,Too fast in class,0,2
+Prof. Brown,Machine Learning,Great teaching style,0,2
+Prof. Brown,Machine Learning,Very helpful,0,3
+Dr. Smith,Calculus,Needs more examples,0,4
+Dr. Smith,Data Structures,Too fast in class,0,3
+Prof. Brown,Data Structures,Needs more examples,0,3
+Prof. Johnson,Calculus,Too fast in class,0,2
+Dr. Smith,Machine Learning,Great teaching style,0,1
+Dr. Williams,Calculus,Strict grading,0,1
+Dr. Smith,Machine Learning,Very helpful,0,1
+Dr. Smith,Machine Learning,Hard to understand,0,2
+Dr. Davis,Machine Learning,Very helpful,0,1
+Dr. Smith,Calculus,Great teaching style,0,1
+Dr. Williams,Data Structures,Hard to understand,0,3
+Dr. Smith,Machine Learning,Great teaching style,0,5
+Dr. Williams,Thermodynamics,Very clear explanations,0,5
+Prof. Johnson,Data Structures,Always available,0,2
+Dr. Smith,Thermodynamics,Always available,0,5
+Dr. Williams,Data Structures,Strict grading,0,4
+Prof. Johnson,Data Structures,Too fast in class,0,5
+Dr. Smith,Thermodynamics,Useless rubbish,1,4
+Dr. Smith,Data Structures,Very helpful,0,2
+Prof. Johnson,Thermodynamics,I hate this teacher,1,4
+Dr. Davis,Calculus,Great teaching style,0,1
+Dr. Williams,Data Structures,Very clear explanations,0,1
+Prof. Brown,Data Structures,Always available,0,4
+Dr. Williams,Machine Learning,Strict grading,0,3
+Dr. Smith,Data Structures,Very clear explanations,0,4
+Dr. Williams,Machine Learning,Great teaching style,0,1
+Prof. Brown,Thermodynamics,You are an idiot,1,1
+Prof. Brown,Machine Learning,You are an idiot,1,4
+Dr. Smith,Data Structures,Needs more examples,0,1
+Dr. Davis,Thermodynamics,Always available,0,4
+Dr. Williams,Thermodynamics,Very clear explanations,0,2
+Dr. Davis,Calculus,Great teaching style,0,4
+Prof. Johnson,Data Structures,Great teaching style,0,4
+Prof. Johnson,Data Structures,Hard to understand,0,3
+Prof. Johnson,Calculus,Strict grading,0,4
+Dr. Davis,Data Structures,Needs more examples,0,3
+Prof. Johnson,Machine Learning,Too fast in class,0,5
+Dr. Williams,Machine Learning,Always available,0,1
+Prof. Johnson,Data Structures,Useless rubbish,1,2
+Dr. Smith,Data Structures,Hard to understand,0,2
+Dr. Smith,Thermodynamics,Too fast in class,0,5
+Dr. Smith,Data Structures,Great teaching style,0,2
+Prof. Brown,Machine Learning,Too fast in class,0,2
+Prof. Brown,Thermodynamics,Very helpful,0,5
+Prof. Johnson,Machine Learning,Needs more examples,0,4
+Dr. Davis,Thermodynamics,Always available,0,5
+Prof. Johnson,Calculus,Hard to understand,0,3
+Dr. Davis,Calculus,Always available,0,4
+Dr. Williams,Thermodynamics,Great teaching style,0,3
+Dr. Williams,Calculus,Too fast in class,0,1
+Prof. Brown,Calculus,Great teaching style,0,2
+Prof. Johnson,Data Structures,Very helpful,0,3
+Dr. Smith,Thermodynamics,Very helpful,0,4
+Prof. Johnson,Calculus,Great teaching style,0,4
+Dr. Williams,Machine Learning,Very helpful,0,5
+Prof. Johnson,Thermodynamics,You are an idiot,1,3
+Dr. Davis,Calculus,Great teaching style,0,2
+Dr. Williams,Thermodynamics,Always available,0,2
+Prof. Johnson,Machine Learning,You are an idiot,1,5
+Prof. Brown,Calculus,Very helpful,0,3
+Dr. Davis,Data Structures,Great teaching style,0,1
+Prof. Johnson,Calculus,Very clear explanations,0,4
+Prof. Brown,Calculus,Strict grading,0,2
+Dr. Smith,Data Structures,Great teaching style,0,2
+Prof. Brown,Thermodynamics,Needs more examples,0,3
+Prof. Johnson,Machine Learning,Hard to understand,0,2
+Dr. Davis,Data Structures,Very clear explanations,0,3
+Prof. Johnson,Data Structures,Too fast in class,0,5
+Dr. Smith,Thermodynamics,Too fast in class,0,3
+Prof. Brown,Thermodynamics,Very clear explanations,0,1
+Dr. Smith,Thermodynamics,Hard to understand,0,5
+Prof. Brown,Data Structures,Too fast in class,0,4
+Prof. Brown,Thermodynamics,Needs more examples,0,5
+Dr. Davis,Thermodynamics,Hard to understand,0,3
+Prof. Brown,Machine Learning,Strict grading,0,3
+Dr. Williams,Thermodynamics,Very clear explanations,0,2
+Dr. Davis,Data Structures,Great teaching style,0,4
+Dr. Williams,Machine Learning,Very clear explanations,0,1
+Dr. Davis,Calculus,Very helpful,0,1
+Dr. Smith,Machine Learning,Too fast in class,0,5
+Prof. Johnson,Machine Learning,Needs more examples,0,4
+Prof. Brown,Thermodynamics,Very helpful,0,5
+Prof. Johnson,Thermodynamics,Too fast in class,0,3
+Dr. Williams,Data Structures,Too fast in class,0,3
+Dr. Williams,Data Structures,Strict grading,0,3
+Dr. Davis,Data Structures,Needs more examples,0,2
+Dr. Davis,Machine Learning,Terrible person,1,3
+Dr. Williams,Machine Learning,You are an idiot,1,1
+Dr. Williams,Machine Learning,Great teaching style,0,1
+Dr. Williams,Calculus,Always available,0,4
+Dr. Williams,Calculus,Hard to understand,0,3
+Prof. Johnson,Calculus,Very clear explanations,0,2
+Dr. Smith,Machine Learning,Strict grading,0,2
+Dr. Davis,Machine Learning,Very helpful,0,2
+Prof. Johnson,Data Structures,Hard to understand,0,4
+Dr. Williams,Machine Learning,Very clear explanations,0,5
+Dr. Smith,Machine Learning,You are an idiot,1,5
+Prof. Brown,Calculus,Always available,0,5
+Dr. Williams,Calculus,Very clear explanations,0,4
+Dr. Smith,Calculus,Hard to understand,0,3
+Dr. Davis,Machine Learning,I hate this teacher,1,2
+Prof. Johnson,Calculus,Too fast in class,0,5
+Prof. Brown,Data Structures,Great teaching style,0,4
+Prof. Brown,Calculus,Always available,0,4
+Prof. Brown,Data Structures,Very clear explanations,0,1
+Dr. Smith,Machine Learning,Too fast in class,0,3
+Dr. Smith,Thermodynamics,Great teaching style,0,3
+Prof. Brown,Thermodynamics,Needs more examples,0,2
+Prof. Brown,Calculus,Great teaching style,0,4
+Dr. Smith,Machine Learning,Very clear explanations,0,5
+Dr. Davis,Machine Learning,Very clear explanations,0,2
+Prof. Johnson,Machine Learning,Too fast in class,0,4
+Prof. Johnson,Data Structures,Hard to understand,0,1
+Prof. Johnson,Machine Learning,Terrible person,1,3
+Prof. Brown,Thermodynamics,Needs more examples,0,2
+Prof. Brown,Calculus,Needs more examples,0,5
+Dr. Smith,Thermodynamics,Too fast in class,0,3
+Dr. Davis,Calculus,Hard to understand,0,1
+Dr. Davis,Machine Learning,Terrible person,1,1
+Dr. Davis,Thermodynamics,Very clear explanations,0,1
+Dr. Williams,Machine Learning,Very clear explanations,0,3
+Dr. Smith,Calculus,Very clear explanations,0,3
+Dr. Williams,Calculus,Needs more examples,0,3
+Dr. Williams,Machine Learning,Great teaching style,0,2
+Dr. Smith,Machine Learning,Needs more examples,0,3
+Prof. Johnson,Thermodynamics,Needs more examples,0,2
+Dr. Williams,Thermodynamics,Useless rubbish,1,1
+Prof. Brown,Calculus,Useless rubbish,1,4
+Dr. Davis,Thermodynamics,Very helpful,0,2
+Dr. Williams,Machine Learning,Very clear explanations,0,3
+Prof. Johnson,Machine Learning,Always available,0,5
+Dr. Williams,Machine Learning,Strict grading,0,3
+Prof. Johnson,Thermodynamics,Useless rubbish,1,3
+Dr. Williams,Machine Learning,Always available,0,2
+Dr. Davis,Thermodynamics,Hard to understand,0,3
+Dr. Williams,Calculus,Needs more examples,0,5
+Prof. Brown,Thermodynamics,Too fast in class,0,1
+Dr. Williams,Data Structures,Needs more examples,0,3
+Dr. Williams,Thermodynamics,Hard to understand,0,2
+Dr. Davis,Calculus,Needs more examples,0,4
+Prof. Brown,Thermodynamics,Always available,0,5
+Prof. Johnson,Thermodynamics,Needs more examples,0,2
+Dr. Smith,Machine Learning,Very clear explanations,0,1
+Prof. Brown,Machine Learning,Hard to understand,0,1
+Prof. Brown,Thermodynamics,Strict grading,0,2
+Dr. Williams,Thermodynamics,Too fast in class,0,3
+Dr. Williams,Machine Learning,Hard to understand,0,3
+Dr. Williams,Thermodynamics,Hard to understand,0,2
+Dr. Williams,Thermodynamics,Needs more examples,0,4
+Dr. Williams,Data Structures,Hard to understand,0,1
+Prof. Brown,Calculus,Always available,0,1
+Dr. Davis,Data Structures,Very helpful,0,2
+Dr. Williams,Thermodynamics,Very helpful,0,2
+Prof. Johnson,Machine Learning,Very clear explanations,0,4
+Prof. Johnson,Data Structures,Too fast in class,0,5
+Prof. Johnson,Data Structures,Strict grading,0,4
+Dr. Williams,Thermodynamics,Always available,0,3
+Dr. Smith,Calculus,Needs more examples,0,2
+Dr. Smith,Machine Learning,Terrible person,1,1
+Prof. Brown,Thermodynamics,Strict grading,0,2
+Dr. Williams,Calculus,Great teaching style,0,1
+Dr. Davis,Data Structures,Terrible person,1,1
+Dr. Davis,Machine Learning,Always available,0,3
+Dr. Davis,Thermodynamics,Strict grading,0,3
+Prof. Johnson,Machine Learning,You are an idiot,1,5
+Prof. Johnson,Machine Learning,Very helpful,0,2
+Prof. Brown,Calculus,Too fast in class,0,4
+Prof. Brown,Machine Learning,I hate this teacher,1,4
+Prof. Brown,Thermodynamics,Great teaching style,0,1
+Dr. Smith,Machine Learning,Very clear explanations,0,5
+Prof. Brown,Machine Learning,Too fast in class,0,2
+Dr. Williams,Calculus,Very helpful,0,5
+Dr. Davis,Machine Learning,Useless rubbish,1,4
+Dr. Davis,Thermodynamics,Great teaching style,0,2
+Dr. Davis,Data Structures,Too fast in class,0,3
+Dr. Smith,Calculus,Great teaching style,0,5
+Dr. Williams,Thermodynamics,Very clear explanations,0,1
+Prof. Brown,Thermodynamics,Always available,0,1
+Dr. Williams,Thermodynamics,Always available,0,5
+Prof. Brown,Calculus,Too fast in class,0,4
+Prof. Johnson,Data Structures,Needs more examples,0,3
+Dr. Davis,Calculus,Needs more examples,0,2
+Dr. Smith,Thermodynamics,Always available,0,5
+Prof. Johnson,Calculus,Great teaching style,0,1
+Prof. Johnson,Calculus,Hard to understand,0,3
+Prof. Johnson,Thermodynamics,Strict grading,0,3
+Dr. Davis,Thermodynamics,Needs more examples,0,1
+Dr. Williams,Calculus,Very helpful,0,1
+Dr. Williams,Thermodynamics,Hard to understand,0,5
+Prof. Johnson,Thermodynamics,Very clear explanations,0,1
+Prof. Brown,Calculus,Always available,0,1
+Prof. Johnson,Thermodynamics,Hard to understand,0,3
+Prof. Johnson,Calculus,Hard to understand,0,3
+Dr. Smith,Thermodynamics,Strict grading,0,1
+Prof. Brown,Data Structures,Very helpful,0,4
+Dr. Williams,Data Structures,Always available,0,3
+Dr. Davis,Machine Learning,Hard to understand,0,2
+Dr. Davis,Thermodynamics,Great teaching style,0,1
+Dr. Williams,Data Structures,Very clear explanations,0,1
+Dr. Smith,Machine Learning,Very helpful,0,2
+Dr. Williams,Thermodynamics,Too fast in class,0,4
+Dr. Smith,Calculus,Strict grading,0,1
+Dr. Davis,Data Structures,Strict grading,0,2
+Prof. Johnson,Data Structures,Terrible person,1,2
+Prof. Brown,Calculus,Great teaching style,0,5
+Dr. Smith,Data Structures,Too fast in class,0,5
+Dr. Smith,Machine Learning,Useless rubbish,1,1
+Prof. Brown,Thermodynamics,Always available,0,2
+Dr. Davis,Data Structures,Very clear explanations,0,3
+Prof. Johnson,Machine Learning,Very clear explanations,0,4
+Prof. Brown,Machine Learning,Very clear explanations,0,5
+Dr. Smith,Data Structures,Too fast in class,0,4
+Dr. Smith,Machine Learning,Hard to understand,0,2
+Prof. Johnson,Calculus,Too fast in class,0,4
+Dr. Williams,Machine Learning,Very helpful,0,4
+Dr. Williams,Machine Learning,Great teaching style,0,1
+Dr. Davis,Data Structures,Needs more examples,0,4
+Dr. Williams,Calculus,Always available,0,1
+Dr. Smith,Thermodynamics,Too fast in class,0,4
+Dr. Williams,Calculus,Very helpful,0,5
+Prof. Johnson,Calculus,Too fast in class,0,1
+Prof. Brown,Machine Learning,You are an idiot,1,5
+Dr. Davis,Calculus,Always available,0,1
+Prof. Johnson,Machine Learning,Hard to understand,0,3
+Dr. Smith,Data Structures,Hard to understand,0,2
+Dr. Williams,Thermodynamics,Strict grading,0,4
+Prof. Johnson,Data Structures,Strict grading,0,2
+Dr. Williams,Calculus,Great teaching style,0,5
+Dr. Smith,Thermodynamics,Strict grading,0,4
+Dr. Smith,Data Structures,Useless rubbish,1,5
+Dr. Davis,Thermodynamics,Hard to understand,0,4
+Dr. Davis,Thermodynamics,Very clear explanations,0,2
+Dr. Williams,Thermodynamics,Hard to understand,0,1
+Prof. Johnson,Thermodynamics,Too fast in class,0,1
+Dr. Williams,Data Structures,Always available,0,3
+Prof. Brown,Thermodynamics,Useless rubbish,1,3
+Dr. Williams,Calculus,Great teaching style,0,4
+Prof. Brown,Machine Learning,Terrible person,1,4
+Prof. Johnson,Machine Learning,Hard to understand,0,4
+Dr. Davis,Machine Learning,Very clear explanations,0,4
+Dr. Smith,Calculus,Very clear explanations,0,4
+Dr. Davis,Calculus,Needs more examples,0,2
+Prof. Brown,Machine Learning,Very helpful,0,1
+Dr. Smith,Machine Learning,Needs more examples,0,1
+Prof. Brown,Calculus,Too fast in class,0,2
+Dr. Smith,Machine Learning,Hard to understand,0,5
+Dr. Davis,Calculus,Hard to understand,0,4
+Dr. Davis,Data Structures,Terrible person,1,4
+Prof. Brown,Machine Learning,Very helpful,0,1
+Dr. Davis,Machine Learning,Needs more examples,0,4
+Prof. Brown,Calculus,Hard to understand,0,2
+Dr. Smith,Machine Learning,Terrible person,1,5
+Prof. Johnson,Thermodynamics,Too fast in class,0,2
+Prof. Brown,Thermodynamics,Very helpful,0,5
+Dr. Smith,Data Structures,Always available,0,2
+Dr. Smith,Data Structures,Very clear explanations,0,2
+Prof. Johnson,Machine Learning,Hard to understand,0,3
+Prof. Brown,Data Structures,Very clear explanations,0,4
+Prof. Brown,Calculus,Hard to understand,0,3
+Dr. Williams,Machine Learning,Needs more examples,0,3
+Dr. Smith,Calculus,I hate this teacher,1,2
+Dr. Smith,Data Structures,Great teaching style,0,2
+Dr. Williams,Calculus,Very helpful,0,3
+Prof. Brown,Machine Learning,Needs more examples,0,3
+Dr. Davis,Thermodynamics,Needs more examples,0,3
+Dr. Smith,Thermodynamics,Too fast in class,0,5
+Dr. Davis,Thermodynamics,Strict grading,0,2
+Dr. Davis,Thermodynamics,Needs more examples,0,4
+Dr. Smith,Machine Learning,Useless rubbish,1,5
+Prof. Brown,Data Structures,Very helpful,0,4
+Prof. Brown,Machine Learning,Very helpful,0,5
+Prof. Brown,Machine Learning,Always available,0,3
+Dr. Davis,Machine Learning,Very clear explanations,0,4
+Prof. Brown,Calculus,Hard to understand,0,4
+Dr. Williams,Thermodynamics,Too fast in class,0,1
+Dr. Williams,Calculus,You are an idiot,1,2
+Dr. Smith,Data Structures,Too fast in class,0,4
+Dr. Smith,Thermodynamics,Very clear explanations,0,2
+Dr. Smith,Data Structures,Hard to understand,0,4
+Prof. Brown,Machine Learning,Hard to understand,0,3
+Dr. Williams,Data Structures,Terrible person,1,3
+Dr. Williams,Thermodynamics,Very clear explanations,0,2
+Dr. Davis,Thermodynamics,Hard to understand,0,4
+Dr. Williams,Data Structures,Hard to understand,0,1
+Dr. Smith,Thermodynamics,Very clear explanations,0,5
+Dr. Davis,Thermodynamics,Needs more examples,0,3
+Dr. Williams,Machine Learning,Always available,0,5
+Dr. Smith,Machine Learning,Too fast in class,0,5
+Dr. Williams,Thermodynamics,Too fast in class,0,3
+Dr. Davis,Calculus,Always available,0,3
+Prof. Johnson,Data Structures,Too fast in class,0,3
+Dr. Davis,Thermodynamics,Too fast in class,0,5
+Dr. Smith,Thermodynamics,Very clear explanations,0,3
+Prof. Johnson,Data Structures,Too fast in class,0,3
+Dr. Smith,Calculus,Too fast in class,0,1
+Prof. Johnson,Thermodynamics,Very helpful,0,3
+Dr. Williams,Machine Learning,Great teaching style,0,2
+Dr. Williams,Calculus,Very helpful,0,4
+Prof. Brown,Calculus,Strict grading,0,4
+Dr. Davis,Thermodynamics,Needs more examples,0,3
+Prof. Brown,Thermodynamics,Too fast in class,0,5
+Prof. Brown,Data Structures,Hard to understand,0,4
+Dr. Davis,Calculus,Hard to understand,0,4
+Prof. Brown,Calculus,Very helpful,0,5
+Dr. Williams,Machine Learning,Hard to understand,0,2
+Dr. Williams,Data Structures,Great teaching style,0,4
+Dr. Williams,Calculus,Very clear explanations,0,5
+Prof. Johnson,Data Structures,Hard to understand,0,5
+Dr. Williams,Machine Learning,Too fast in class,0,4
+Dr. Davis,Thermodynamics,Strict grading,0,5
+Dr. Davis,Calculus,Great teaching style,0,5
+Prof. Johnson,Thermodynamics,Very helpful,0,1
+Prof. Brown,Machine Learning,Needs more examples,0,2
+Prof. Johnson,Thermodynamics,Great teaching style,0,2
+Dr. Smith,Calculus,Needs more examples,0,2
+Dr. Williams,Data Structures,Needs more examples,0,5
+Prof. Brown,Calculus,Strict grading,0,3
+Dr. Williams,Thermodynamics,Strict grading,0,5
+Dr. Smith,Calculus,Too fast in class,0,5
+Prof. Brown,Thermodynamics,Strict grading,0,2
+Prof. Johnson,Calculus,Very helpful,0,4
+Dr. Williams,Machine Learning,Very helpful,0,5
+Dr. Smith,Machine Learning,Always available,0,2
+Dr. Smith,Data Structures,I hate this teacher,1,5
+Dr. Davis,Machine Learning,Needs more examples,0,3
+Dr. Williams,Data Structures,Too fast in class,0,2
+Dr. Williams,Calculus,Hard to understand,0,4
+Dr. Williams,Data Structures,Very clear explanations,0,5
+Prof. Johnson,Data Structures,Needs more examples,0,5
+Dr. Davis,Machine Learning,Strict grading,0,2
+Dr. Smith,Data Structures,Great teaching style,0,5
+Dr. Davis,Thermodynamics,Useless rubbish,1,3
+Dr. Davis,Data Structures,Hard to understand,0,5
+Prof. Brown,Data Structures,Needs more examples,0,2
+Prof. Brown,Data Structures,Terrible person,1,2
+Dr. Davis,Calculus,Great teaching style,0,4
+Dr. Davis,Data Structures,Very helpful,0,3
+Dr. Davis,Data Structures,Great teaching style,0,3
+Dr. Smith,Machine Learning,Hard to understand,0,3
+Dr. Smith,Data Structures,Hard to understand,0,3
+Prof. Brown,Thermodynamics,Great teaching style,0,5
+Dr. Davis,Data Structures,Very clear explanations,0,1
+Dr. Smith,Data Structures,Strict grading,0,5
+Dr. Smith,Calculus,You are an idiot,1,1
+Dr. Davis,Data Structures,Strict grading,0,1
+Prof. Johnson,Machine Learning,Always available,0,5
+Prof. Johnson,Thermodynamics,Too fast in class,0,3
+Dr. Smith,Machine Learning,Strict grading,0,1
+Dr. Williams,Thermodynamics,Needs more examples,0,4
+Dr. Smith,Data Structures,Hard to understand,0,2
+Prof. Johnson,Thermodynamics,Strict grading,0,2
+Dr. Davis,Thermodynamics,Very helpful,0,1
+Prof. Brown,Machine Learning,Too fast in class,0,2
+Dr. Williams,Machine Learning,Hard to understand,0,3
+Prof. Brown,Data Structures,Very helpful,0,1
+Prof. Brown,Thermodynamics,Needs more examples,0,3
+Prof. Johnson,Data Structures,Needs more examples,0,3
+Dr. Davis,Thermodynamics,Too fast in class,0,3
+Dr. Williams,Calculus,Very helpful,0,3
+Dr. Davis,Machine Learning,Needs more examples,0,1
+Dr. Davis,Thermodynamics,Great teaching style,0,5
+Dr. Williams,Thermodynamics,Very clear explanations,0,3
+Dr. Davis,Machine Learning,Too fast in class,0,1
+Dr. Smith,Data Structures,Very helpful,0,3
+Dr. Smith,Machine Learning,Very clear explanations,0,4
+Dr. Smith,Calculus,Too fast in class,0,4
+Dr. Davis,Machine Learning,Hard to understand,0,3
+Prof. Brown,Data Structures,Very helpful,0,3
+Prof. Johnson,Thermodynamics,Needs more examples,0,4
+Dr. Williams,Machine Learning,Always available,0,4
+Dr. Smith,Data Structures,Great teaching style,0,3
+Prof. Brown,Calculus,Very helpful,0,4
+Dr. Davis,Data Structures,Too fast in class,0,3
+Dr. Davis,Thermodynamics,Always available,0,1
+Prof. Johnson,Thermodynamics,Hard to understand,0,4
+Prof. Brown,Data Structures,Strict grading,0,3
+Prof. Brown,Data Structures,Very helpful,0,1
+Dr. Williams,Data Structures,Very clear explanations,0,1
+Dr. Williams,Calculus,Terrible person,1,4
+Dr. Williams,Machine Learning,You are an idiot,1,4
+Dr. Davis,Calculus,Needs more examples,0,4
+Prof. Brown,Machine Learning,Strict grading,0,3
+Dr. Davis,Data Structures,Great teaching style,0,3
+Dr. Williams,Thermodynamics,Always available,0,4
+Prof. Brown,Thermodynamics,Hard to understand,0,3
+Prof. Brown,Data Structures,Very helpful,0,4
+Dr. Davis,Calculus,Too fast in class,0,1
+Dr. Williams,Data Structures,Strict grading,0,5
+Dr. Smith,Thermodynamics,Too fast in class,0,2
+Prof. Brown,Thermodynamics,Needs more examples,0,2
+Dr. Williams,Calculus,You are an idiot,1,4
+Dr. Smith,Thermodynamics,Strict grading,0,1
+Prof. Brown,Machine Learning,Too fast in class,0,3
+Dr. Williams,Thermodynamics,Always available,0,3
+Prof. Brown,Data Structures,Very helpful,0,3
+Dr. Smith,Thermodynamics,Too fast in class,0,3
+Prof. Johnson,Thermodynamics,Very helpful,0,4
+Dr. Davis,Thermodynamics,Hard to understand,0,3
+Dr. Davis,Calculus,Needs more examples,0,3
+Dr. Smith,Data Structures,Terrible person,1,3
+Dr. Williams,Machine Learning,Very helpful,0,5
+Dr. Smith,Calculus,Always available,0,2
+Prof. Brown,Calculus,Very clear explanations,0,5
+Prof. Johnson,Thermodynamics,Hard to understand,0,1
+Prof. Brown,Thermodynamics,Useless rubbish,1,1
+Dr. Williams,Machine Learning,Hard to understand,0,3
+Dr. Smith,Data Structures,Useless rubbish,1,1
+Dr. Smith,Machine Learning,Great teaching style,0,3
+Dr. Smith,Thermodynamics,Great teaching style,0,3
+Dr. Davis,Calculus,Terrible person,1,3
+Dr. Williams,Machine Learning,Very helpful,0,3
+Prof. Johnson,Machine Learning,Hard to understand,0,5
+Dr. Williams,Thermodynamics,Hard to understand,0,5
+Dr. Smith,Data Structures,Hard to understand,0,1
+Dr. Williams,Machine Learning,Hard to understand,0,2
+Prof. Johnson,Thermodynamics,Hard to understand,0,3
+Dr. Williams,Machine Learning,Needs more examples,0,1
+Dr. Davis,Calculus,Great teaching style,0,5
+Dr. Smith,Thermodynamics,Hard to understand,0,5
+Prof. Johnson,Calculus,Too fast in class,0,3
+Dr. Williams,Thermodynamics,Too fast in class,0,2
+Dr. Davis,Thermodynamics,Too fast in class,0,5
+Prof. Johnson,Data Structures,Always available,0,4
+Prof. Johnson,Calculus,Very helpful,0,1
+Prof. Johnson,Calculus,Great teaching style,0,1
+Dr. Smith,Calculus,Terrible person,1,5
+Dr. Davis,Machine Learning,Strict grading,0,2
+Dr. Smith,Data Structures,Too fast in class,0,3
+Prof. Brown,Calculus,Too fast in class,0,1
+Dr. Smith,Machine Learning,Hard to understand,0,3
+Dr. Williams,Calculus,Needs more examples,0,1
+Dr. Smith,Calculus,Too fast in class,0,3
+Prof. Brown,Machine Learning,Hard to understand,0,4
+Dr. Davis,Machine Learning,Very clear explanations,0,4
+Dr. Davis,Thermodynamics,Needs more examples,0,4
+Dr. Davis,Calculus,Great teaching style,0,1
+Dr. Smith,Data Structures,I hate this teacher,1,4
+Dr. Smith,Data Structures,Hard to understand,0,2
+Prof. Johnson,Calculus,Great teaching style,0,1
+Dr. Davis,Calculus,Very helpful,0,1
+Dr. Davis,Thermodynamics,Too fast in class,0,2
+Prof. Brown,Thermodynamics,Hard to understand,0,4
+Prof. Brown,Data Structures,Useless rubbish,1,5
+Dr. Davis,Thermodynamics,You are an idiot,1,1
+Dr. Smith,Thermodynamics,Hard to understand,0,5
+Prof. Johnson,Calculus,Too fast in class,0,5
+Dr. Williams,Data Structures,Very helpful,0,5
+Prof. Brown,Thermodynamics,Strict grading,0,3
+Dr. Davis,Calculus,Very helpful,0,4
+Prof. Brown,Calculus,Very clear explanations,0,5
+Dr. Davis,Data Structures,Strict grading,0,5
+Prof. Brown,Machine Learning,You are an idiot,1,5
+Dr. Smith,Calculus,Great teaching style,0,1
+Prof. Brown,Machine Learning,Great teaching style,0,1
+Dr. Williams,Calculus,Hard to understand,0,5
+Dr. Davis,Machine Learning,Strict grading,0,1
+Prof. Johnson,Thermodynamics,Great teaching style,0,1
+Prof. Johnson,Machine Learning,Strict grading,0,5
+Dr. Davis,Machine Learning,Great teaching style,0,4
+Dr. Davis,Calculus,Too fast in class,0,1
+Prof. Johnson,Calculus,Very helpful,0,5
+Dr. Williams,Machine Learning,Strict grading,0,4
+Dr. Smith,Machine Learning,Strict grading,0,1
+Prof. Johnson,Calculus,Hard to understand,0,5
+Dr. Williams,Machine Learning,Needs more examples,0,4
+Dr. Davis,Calculus,Needs more examples,0,3
+Prof. Brown,Thermodynamics,Very helpful,0,3
+Dr. Davis,Calculus,Very clear explanations,0,4
+Dr. Davis,Calculus,Needs more examples,0,2
+Dr. Williams,Calculus,Very helpful,0,1
+Prof. Brown,Thermodynamics,Too fast in class,0,3
+Dr. Davis,Machine Learning,Very helpful,0,4
+Dr. Davis,Thermodynamics,Very helpful,0,3
+Dr. Williams,Machine Learning,I hate this teacher,1,4
+Prof. Johnson,Data Structures,Needs more examples,0,1
+Dr. Williams,Machine Learning,Needs more examples,0,3
+Dr. Williams,Data Structures,Terrible person,1,4
+Dr. Smith,Calculus,Terrible person,1,3

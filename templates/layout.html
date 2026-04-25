@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPulse | Faculty Transparency</title>
+    
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Animation Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --glass: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --accent: #00d2ff;
+            --accent-2: #92fe9d;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: #0f172a;
+            color: white;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Animated Background Blobs */
+        .blob {
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            filter: blur(80px);
+            border-radius: 50%;
+            z-index: -1;
+            opacity: 0.2;
+            animation: move 20s infinite alternate;
+        }
+        .blob-2 {
+            right: -100px; top: -100px;
+            background: #ff0080;
+            animation-duration: 15s;
+        }
+        @keyframes move {
+            from { transform: translate(-10%, -10%); }
+            to { transform: translate(20%, 20%); }
+        }
+
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .glass-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+        }
+
+        .nav-glass {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .btn-modern {
+            border-radius: 12px;
+            padding: 12px 24px;
+            font-weight: 600;
+            transition: 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Star Rating Visuals */
+        .star-rating {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: flex-start;
+        }
+        .star-rating input { display: none; }
+        .star-rating label {
+            font-size: 2rem;
+            color: #444;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .star-rating input:checked ~ label,
+        .star-rating label:hover,
+        .star-rating label:hover ~ label { color: #ffca08; }
+
+    </style>
+</head>
+<body>
+    <div class="blob"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar navbar-expand-lg nav-glass sticky-top mb-5 py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 animate__animated animate__fadeInLeft" href="/">
+                <i class="fas fa-bolt text-info me-2"></i>EduPulse
+            </a>
+            <div class="ms-auto">
+                {% if current_user.is_authenticated %}
+                    <span class="me-3 text-light opacity-75">Welcome, {{ current_user.username }}</span>
+                    <a class="btn btn-outline-info btn-modern me-2" href="/dashboard">Dashboard</a>
+                    <a class="btn btn-danger btn-modern" href="/logout">Logout</a>
+                {% else %}
+                    <a class="btn btn-info btn-modern text-white" href="/login">Get Started</a>
+                {% endif %}
+            </div>
+        </div>
+    </nav>
+
+    <div class="container pb-5">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}{% for category, message in messages %}
+            <div class="alert glass-card text-white border-0 animate__animated animate__shakeX">
+                <i class="fas fa-info-circle me-2"></i> {{ message }}
+            </div>
+          {% endfor %}{% endif %}
+        {% endwith %}
+
+        {% block content %}{% endblock %}
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+<!-- Modern Floating Chatbot -->
+    <div id="chatbot-container" style="position: fixed; bottom: 30px; right: 30px; z-index: 9999;">
+        <button class="btn btn-info rounded-circle shadow-lg p-3 animate__animated animate__bounceIn" 
+                onclick="toggleChat()" style="width: 60px; height: 60px; border: 2px solid white;">
+            <i class="fas fa-robot text-white fs-4"></i>
+        </button>
+
+        <div id="chat-window" class="glass-card mt-3 animate__animated animate__fadeInUp" 
+             style="display: none; width: 320px; position: absolute; bottom: 80px; right: 0; background: rgba(15, 23, 42, 0.95); overflow: hidden;">
+            <div class="p-3 bg-info text-white d-flex justify-content-between align-items-center">
+                <span class="fw-bold"><i class="fas fa-microchip me-2"></i>EduPulse Helper</span>
+                <button class="btn-close btn-close-white" onclick="toggleChat()"></button>
+            </div>
+            <div id="chat-logs" class="p-3" style="height: 250px; overflow-y: auto; font-size: 0.9rem; color: #e2e8f0;">
+                <div class="mb-2"><b>Bot:</b> Hello! Ask me about exams, campus, or fees.</div>
+            </div>
+            <div class="p-3 border-top border-secondary">
+                <div class="input-group">
+                    <input type="text" id="bot-input" class="form-control bg-dark text-white border-secondary" placeholder="Type here...">
+                    <button class="btn btn-info text-white" onclick="askBot()"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleChat() {
+            const win = document.getElementById('chat-window');
+            win.style.display = win.style.display === 'none' ? 'block' : 'none';
+        }
+
+        async function askBot() {
+            const inp = document.getElementById('bot-input');
+            const logs = document.getElementById('chat-logs');
+            const userMsg = inp.value;
+            if(!userMsg) return;
+
+            logs.innerHTML += `<div class="mb-2 text-info text-end"><b>You:</b> ${userMsg}</div>`;
+            inp.value = "";
+
+            const response = await fetch('/chatbot', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({message: userMsg})
+            });
+            const data = await response.json();
+            
+            logs.innerHTML += `<div class="mb-2"><b>Bot:</b> ${data.response}</div>`;
+            logs.scrollTop = logs.scrollHeight;
+        }
+    </script>
+</body>
+</html>

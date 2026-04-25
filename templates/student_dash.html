@@ -1,0 +1,175 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="row g-4 animate__animated animate__fadeIn">
+    
+    <!-- LEFT: FEEDBACK FORM -->
+    <div class="col-md-7" data-aos="fade-right">
+        <div class="glass-card p-4">
+            <h3 class="mb-4 fw-bold text-info"><i class="fas fa-star-half-alt me-2"></i>Faculty & Campus Feedback</h3>
+            <form action="/submit_feedback" method="POST">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label opacity-75 small">Feedback Target</label>
+                        <select name="target_type" class="form-select bg-dark text-white border-secondary rounded-3">
+                            <option value="Campus">Campus Facilities</option>
+                            <option value="Teacher">Specific Teacher</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label opacity-75 small">Select Recipient</label>
+                        <select name="target_name" class="form-select bg-dark text-white border-secondary rounded-3">
+                            <option value="Campus">Campus General</option>
+                            {% for t in teachers %}
+                            <option value="{{t.username}}">{{t.username}}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label opacity-75 small">Rate your experience</label>
+                    <div class="star-rating">
+                        <input type="radio" id="5-stars" name="rating" value="5" required/><label for="5-stars">★</label>
+                        <input type="radio" id="4-stars" name="rating" value="4" /><label for="4-stars">★</label>
+                        <input type="radio" id="3-stars" name="rating" value="3" /><label for="3-stars">★</label>
+                        <input type="radio" id="2-stars" name="rating" value="2" /><label for="2-stars">★</label>
+                        <input type="radio" id="1-star" name="rating" value="1" /><label for="1-star">★</label>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label opacity-75 small">Detailed Comment (Optional)</label>
+                    <textarea name="comment" class="form-control bg-dark text-white border-secondary rounded-3" rows="3" placeholder="Explain your feedback anonymously..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-info btn-modern w-100 text-white fw-bold shadow">
+                    Submit Feedback Anonymously
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- RIGHT: ANONYMOUS CHAT -->
+    <div class="col-md-5" data-aos="fade-left">
+        <div class="glass-card p-4 h-100">
+            <h3 class="mb-4 fw-bold text-info"><i class="fas fa-user-secret me-2"></i>Private Query</h3>
+            <p class="small opacity-50 mb-4">Send a message to a teacher. They will see it as "Anonymous Student" and can reply to you directly.</p>
+            <form action="/send_chat" method="POST">
+                <div class="mb-3">
+                    <label class="small opacity-75">Send to:</label>
+                    <select name="receiver_id" class="form-select bg-dark text-white border-secondary">
+                        {% for t in teachers %}
+                        <option value="{{t.id}}">{{t.username}}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <textarea name="message" class="form-control bg-dark text-white border-secondary" rows="4" placeholder="Type your question here..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-outline-info btn-modern w-100 fw-bold">
+                    Send Private Message
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- BOTTOM: INBOX (TEACHER REPLIES) -->
+    <div class="col-12 mt-4" data-aos="fade-up">
+        <div class="glass-card p-4">
+            <h4 class="fw-bold mb-4"><i class="fas fa-reply-all text-info me-2"></i>Teacher Responses (Inbox)</h4>
+            <div class="row">
+                {% if not replies %}
+                <div class="col-12 text-center py-4">
+                    <p class="text-muted">No replies yet. Private responses from teachers will appear here.</p>
+                </div>
+                {% endif %}
+                
+                {% for r in replies %}
+                <div class="col-md-6 mb-3 animate__animated animate__zoomIn">
+                    <div class="p-3 bg-white bg-opacity-10 border border-info border-opacity-25 rounded-4">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="badge bg-info">New Message</span>
+                            <small class="text-info opacity-75"><i class="fas fa-lock me-1"></i>Encrypted & Anonymous</small>
+                        </div>
+                        <p class="mb-0 text-white-50 small">REPLY:</p>
+                        <p class="fs-5 mb-0">"{{ r.message }}"</p>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+<!-- SECTION: MANAGE MY FEEDBACK -->
+<div class="row mt-4" data-aos="fade-up">
+    <div class="col-12">
+        <div class="glass-card p-4">
+            <h4 class="fw-bold mb-4"><i class="fas fa-history text-info me-2"></i>My Feedback History</h4>
+            <div class="table-responsive">
+                <table class="table table-dark table-hover border-secondary">
+                    <thead>
+                        <tr>
+                            <th>Target</th>
+                            <th>Rating</th>
+                            <th>Comment</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for f in history %}
+                        <tr>
+                            <td>{{ f.target_name }}</td>
+                            <td class="text-warning">{% for i in range(f.rating) %}★{% endfor %}</td>
+                            <td class="small">{{ f.comment[:50] }}...</td>
+                            <td>
+                                <span class="badge {% if f.status == 'Published' %}bg-success{% else %}bg-danger{% endif %}">
+                                    {{ f.status }}
+                                </span>
+                            </td>
+                            <td>
+                                <!-- Edit Button (Triggers Modal) -->
+                                <button class="btn btn-sm btn-outline-info me-2" data-bs-toggle="modal" data-bs-target="#editModal{{f.id}}">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                                <!-- Delete Button -->
+                                <form action="/delete_feedback/{{f.id}}" method="POST" class="d-inline">
+                                    <button class="btn btn-sm btn-outline-danger" onclick="return confirm('Delete this feedback forever?')">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </form>
+                            </td>
+                        </tr>
+
+                        <!-- EDIT MODAL FOR EACH ITEM -->
+                        <div class="modal fade" id="editModal{{f.id}}" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered">
+                                <div class="modal-content glass-card border-info" style="background: #1e293b;">
+                                    <div class="modal-header border-0">
+                                        <h5 class="modal-title">Edit Feedback for {{ f.target_name }}</h5>
+                                        <button type="button" class="btn-close btn-close-white" data-bs-toggle="modal" data-bs-target="#editModal{{f.id}}"></button>
+                                    </div>
+                                    <form action="/edit_feedback/{{f.id}}" method="POST">
+                                        <div class="modal-body">
+                                            <label class="small opacity-75">Update Rating (1-5)</label>
+                                            <input type="number" name="rating" value="{{f.rating}}" min="1" max="5" class="form-control bg-dark text-white mb-3">
+                                            
+                                            <label class="small opacity-75">Update Comment</label>
+                                            <textarea name="comment" class="form-control bg-dark text-white" rows="4">{{f.comment}}</textarea>
+                                        </div>
+                                        <div class="modal-footer border-0">
+                                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                            <button type="submit" class="btn btn-info text-white">Save Changes</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
